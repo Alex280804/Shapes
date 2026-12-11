@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ShapeModels/ShapeModels.csproj" Id="26a61d8d-492f-4c79-b970-50dd82c85662" />
+  <Project Path="Shapes.csproj" />
+</Solution>
