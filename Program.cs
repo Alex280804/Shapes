@@ -6,26 +6,20 @@ public class Program
 
     public static void Main()
     {
-        Circle circle = new Circle(20);
-        Rectangle rectangle = new Rectangle(30,40);
-        Square square = new Square(30);
-        Triangle triangle = new Triangle(15,20,30);
+        List<I2DObject> shapes = new List<I2DObject>();
+        Circle circle = new Circle(2);
+        Rectangle rectangle = new Rectangle(3,4);
+        shapes.Add(circle);
+        shapes.Add(rectangle);
 
-        Console.WriteLine("Rectangle");
-        Console.WriteLine($"Area: {rectangle.Area}");
-        Console.WriteLine($"Circumference: {rectangle.Circumference}");
+        foreach(I2DObject shape in shapes)
+        {
+            Console.WriteLine($"Area: {shape.Circumference}");
+            Console.WriteLine($"Circumference: {shape.Area}");
 
-        Console.WriteLine("Circle");
-        Console.WriteLine($"Area: {circle.Area}");
-        Console.WriteLine($"Circumference: {circle.Circumference}");
+        }
 
-        Console.WriteLine("Square");
-        Console.WriteLine($"Area: {square.Area}");
-        Console.WriteLine($"Circumference: {square.Circumference}");
 
-        Console.WriteLine("Triangle");
-        Console.WriteLine($"Area: {triangle.Area}");
-        Console.WriteLine($"Circumference: {triangle.Circumference}");
     }
 
 }
